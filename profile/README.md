@@ -15,7 +15,7 @@ npx mcpgrader -- npx -y @modelcontextprotocol/server-everything
 | | |
 |---|---|
 | 🧰 **[mcpgrader](https://github.com/mcpgrader/mcpgrader)** | The CLI, GitHub Action and agent skill |
-| 🏆 **[leaderboard](https://github.com/mcpgrader/leaderboard)** | Report cards for popular MCP servers, re-checked daily (coming soon) |
+| 🏆 **[leaderboard](https://mcpgrader.github.io/leaderboard/)** | Report cards for popular MCP servers, re-checked daily ([demo](https://mcpgrader.github.io/leaderboard/), [source](https://github.com/mcpgrader/leaderboard)) |
 | 🍺 **[homebrew-tap](https://github.com/mcpgrader/homebrew-tap)** | `brew install mcpgrader/tap/mcpgrader` |
 
 Install with `npm`, `cargo`, `brew` or a one-line script. See the [installation guide](https://github.com/mcpgrader/mcpgrader/blob/main/docs/installation.md).
